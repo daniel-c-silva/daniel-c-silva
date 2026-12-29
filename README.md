@@ -29,6 +29,6 @@ Full-stack developer in Porto, Portugal. I moslty build apps with **React** and 
 ### Game Dev
 [![My Skills](https://skillicons.dev/icons?i=unity,gamemakerstudio)](https://skillicons.dev)
 # GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=daniel-c-silva&theme=transparent&hide_border=false&include_all_commits=true&count_private=true)<br/>
+[![daniel-c-silva's GitHub Stats](https://www.githubstats.tech/api/card?username=daniel-c-silva&theme=lavender-dream&size=default&show_name=1&show_grade=1&show_stars=1&show_commits=1&show_prs=0&show_issues=1&show_contributed=0&show_year=0&show_top_repo=1&show_profile=0&show_top_percent=1&contrib_stars=1)](https://www.githubstats.tech)silva&theme=transparent&hide_border=false&include_all_commits=true&count_private=true)<br/>
 ![](https://streak-stats.demolab.com/?user=daniel-c-silva&theme=transparent&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=daniel-c-silva&theme=transparent&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
